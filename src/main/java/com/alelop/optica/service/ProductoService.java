@@ -9,4 +9,4 @@ public interface ProductoService {
     Producto actualizar(Long id, Producto p);
     void eliminar(Long id);
     Producto buscar(Long id);
-}
+    }
